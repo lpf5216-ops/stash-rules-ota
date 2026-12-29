@@ -1,3 +1,4 @@
+# rules_version: 280
 payload:
   - DOMAIN-SUFFIX,google.com
   - DOMAIN-SUFFIX,googleapis.com
@@ -19,7 +20,6 @@ payload:
   - DOMAIN-SUFFIX,github.com
   - DOMAIN-SUFFIX,githubusercontent.com
   - DOMAIN-SUFFIX,cursorvm.com
-  - DOMAIN-SUFFIX,googlevideo.com
   - DOMAIN-SUFFIX,googleadservices.com
   - DOMAIN-SUFFIX,share.google
   - DOMAIN-SUFFIX,cursor-cdn.com

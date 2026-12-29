@@ -1,7 +1,7 @@
+# rules_version: 280
 payload:
   - DOMAIN-SUFFIX,speed.cloudflare.com
   - DOMAIN-SUFFIX,fast.com
-  - DOMAIN-SUFFIX,youtube.com
   - DOMAIN-SUFFIX,x.com
   - DOMAIN-SUFFIX,wikipedia.org
   - DOMAIN-SUFFIX,adsafeprotected.com
@@ -23,13 +23,11 @@ payload:
   - DOMAIN-SUFFIX,kubb.tv
   - DOMAIN-SUFFIX,ip-api.com
   - DOMAIN-SUFFIX,uymgg1.com
-  - DOMAIN-SUFFIX,ytimg.com
   - DOMAIN-SUFFIX,dmit.io
   - DOMAIN-SUFFIX,doubleverify.com
   - DOMAIN-SUFFIX,app-analytics-services.com
   - DOMAIN-SUFFIX,capcutapi.com
   - DOMAIN-SUFFIX,ddys.ai
-  - DOMAIN-SUFFIX,ggpht.com
   - DOMAIN-SUFFIX,jomoxc.com
   - DOMAIN-SUFFIX,puata.info
   - DOMAIN-SUFFIX,cdnbuild.net
@@ -183,7 +181,6 @@ payload:
   - DOMAIN-SUFFIX,ldldhg838.icu
   - DOMAIN-SUFFIX,mckinsey.com
   - DOMAIN-SUFFIX,media-amazon.com
-  - DOMAIN-SUFFIX,netflix.com
   - DOMAIN-SUFFIX,pt1lib.org
   - DOMAIN-SUFFIX,sgsxte.cc
   - DOMAIN-SUFFIX,shiningcv.com
@@ -308,7 +305,6 @@ payload:
   - DOMAIN-SUFFIX,singlelogin.org
   - DOMAIN-SUFFIX,siteimproveanalytics.com
   - DOMAIN-SUFFIX,siteimproveanalytics.io
-  - DOMAIN-SUFFIX,spotify.com
   - DOMAIN-SUFFIX,springernature.com
   - DOMAIN-SUFFIX,streampluxe.vip
   - DOMAIN-SUFFIX,stripchat2.com

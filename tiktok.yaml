@@ -1,3 +1,4 @@
+# rules_version: 280
 payload:
   - DOMAIN-SUFFIX,tiktok.com
   - DOMAIN-SUFFIX,tiktokv.com
