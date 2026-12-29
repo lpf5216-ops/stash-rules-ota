@@ -29,3 +29,15 @@ payload:
   - DOMAIN-SUFFIX,oaistatic.com
   - DOMAIN-SUFFIX,oaiusercontent.com
   - DOMAIN-SUFFIX,withgoogle.com
+  - DOMAIN-SUFFIX,butterfly-effect.dev
+  - DOMAIN-SUFFIX,chapturist.com
+  - DOMAIN-SUFFIX,grok.com
+  - DOMAIN-SUFFIX,gvt2.com
+  - DOMAIN-SUFFIX,manus.im
+  - DOMAIN-SUFFIX,meta.ai
+  - DOMAIN-SUFFIX,metaaivm.com
+  - DOMAIN-SUFFIX,muse.ai
+  - DOMAIN-SUFFIX,pki.goog
+  - DOMAIN-SUFFIX,txyz.ai
+  - DOMAIN-SUFFIX,workbuddy.ai
+  - DOMAIN-SUFFIX,x.ai

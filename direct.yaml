@@ -139,12 +139,10 @@ payload:
   - DOMAIN-SUFFIX,yhz66.com
   - DOMAIN-SUFFIX,bcebos.com
   - DOMAIN-SUFFIX,yhz365.com
-  - DOMAIN-SUFFIX,adtrafficquality.google
   - DOMAIN-SUFFIX,ncs88.com
   - DOMAIN-SUFFIX,ecombdimg.com
   - DOMAIN-SUFFIX,byljxjy.com
   - DOMAIN-SUFFIX,bing.com
-  - DOMAIN-SUFFIX,gvt2.com
   - DOMAIN-SUFFIX,10086.cn
   - DOMAIN-SUFFIX,139.com
   - DOMAIN-SUFFIX,cmecloud.cn
@@ -154,9 +152,6 @@ payload:
   - DOMAIN-SUFFIX,bytednsdoc.com
   - DOMAIN-SUFFIX,bytetcc.com
   - DOMAIN-SUFFIX,bytegecko.com
-  - DOMAIN-SUFFIX,doubleclick.net
-  - DOMAIN-SUFFIX,google-analytics.com
-  - DOMAIN-SUFFIX,googletagmanager.com
   - DOMAIN-SUFFIX,kimi.com
   - DOMAIN-SUFFIX,qcloud.com
   - DOMAIN-SUFFIX,windowsupdate.com
@@ -177,7 +172,6 @@ payload:
   - DOMAIN-SUFFIX,ntp.org.cn
   - DOMAIN-SUFFIX,shenlanche.com.cn
   - DOMAIN-SUFFIX,volcvideos.com
-  - DOMAIN-SUFFIX,ibytedtos.com
   - DOMAIN-SUFFIX,xiaomi.com
   - DOMAIN-SUFFIX,bytedapm.com
   - DOMAIN-SUFFIX,douyinbyte.com
@@ -207,17 +201,9 @@ payload:
   - DOMAIN-SUFFIX,feelgood.cn
   - DOMAIN-SUFFIX,weheretech.cn
   - DOMAIN-SUFFIX,spyun.net
-  - DOMAIN-SUFFIX,this-url-does-not-exist-23ff75fa-2eb1-471a-a54b-5d84694b93e8.invalid
-  - DOMAIN-SUFFIX,this-url-does-not-exist-5f1360b3-c4de-4f73-9329-89b29f9da00f.invalid
-  - DOMAIN-SUFFIX,this-url-does-not-exist-6dcef122-b02c-442c-a880-7fb5b985651e.invalid
-  - DOMAIN-SUFFIX,this-url-does-not-exist-76702f8e-4b7b-4023-8b84-235e74bb0301.invalid
-  - DOMAIN-SUFFIX,this-url-does-not-exist-91645901-1684-4e19-88eb-95927ae68c19.invalid
-  - DOMAIN-SUFFIX,this-url-does-not-exist-de302f44-3dd8-4a9f-99c0-5b92c8c52b44.invalid
-  - DOMAIN-SUFFIX,this-url-does-not-exist-efd7be2a-b115-40f4-bea6-76a392dddf78.invalid
   - DOMAIN-SUFFIX,alyasset.com
   - DOMAIN-SUFFIX,microsoft.com
   - DOMAIN-SUFFIX,npmmirror.com
-  - DOMAIN-SUFFIX,pki.goog
   - DOMAIN-SUFFIX,huorong.cn
   - DOMAIN-SUFFIX,jddj.com
   - DOMAIN-SUFFIX,elemecdn.com
@@ -229,3 +215,65 @@ payload:
   - DOMAIN-SUFFIX,xiaomi.net
   - DOMAIN-SUFFIX,jdcloud-oss.com
   - DOMAIN-SUFFIX,imdada.cn
+  - DOMAIN-SUFFIX,51ping.com
+  - DOMAIN-SUFFIX,aimap.com
+  - DOMAIN-SUFFIX,amazontrust.com
+  - DOMAIN-SUFFIX,apple-dns.net
+  - DOMAIN-SUFFIX,apple-studies.com
+  - DOMAIN-SUFFIX,baike.com
+  - DOMAIN-SUFFIX,bdcgslb.com
+  - DOMAIN-SUFFIX,bytecdn.com
+  - DOMAIN-SUFFIX,bytehwm.com
+  - DOMAIN-SUFFIX,bytemaimg.com
+  - DOMAIN-SUFFIX,bytemastatic.com
+  - DOMAIN-SUFFIX,certum.pl
+  - DOMAIN-SUFFIX,chmsrv.com
+  - DOMAIN-SUFFIX,chnsrv.com
+  - DOMAIN-SUFFIX,cmpassport.com
+  - DOMAIN-SUFFIX,comodoca.com
+  - DOMAIN-SUFFIX,digicert.com
+  - DOMAIN-SUFFIX,dizgslb.com
+  - DOMAIN-SUFFIX,dnse2.com
+  - DOMAIN-SUFFIX,doupay.com
+  - DOMAIN-SUFFIX,ecombdapi.com
+  - DOMAIN-SUFFIX,ecombdpage.com
+  - DOMAIN-SUFFIX,huoshanimg.com
+  - DOMAIN-SUFFIX,itunes.com
+  - DOMAIN-SUFFIX,ks-cdn.com
+  - DOMAIN-SUFFIX,ksyuncdn.com
+  - DOMAIN-SUFFIX,kuiniuca.com
+  - DOMAIN-SUFFIX,lencr.org
+  - DOMAIN-SUFFIX,live.com
+  - DOMAIN-SUFFIX,mi.com
+  - DOMAIN-SUFFIX,miaozhen.com
+  - DOMAIN-SUFFIX,msn.com
+  - DOMAIN-SUFFIX,obriccloud.com
+  - DOMAIN-SUFFIX,office.com
+  - DOMAIN-SUFFIX,pipopay.com
+  - DOMAIN-SUFFIX,pkoplink.com
+  - DOMAIN-SUFFIX,qiezibenpao.com
+  - DOMAIN-SUFFIX,qingzhou.pro
+  - DOMAIN-SUFFIX,qishui.com
+  - DOMAIN-SUFFIX,rapidssl.com
+  - DOMAIN-SUFFIX,rumt-zh.com
+  - DOMAIN-SUFFIX,safebrowsing.apple
+  - DOMAIN-SUFFIX,sankuai.com
+  - DOMAIN-SUFFIX,sectigo.com
+  - DOMAIN-SUFFIX,smtcdns.com
+  - DOMAIN-SUFFIX,starfieldtech.com
+  - DOMAIN-SUFFIX,tabobao.com
+  - DOMAIN-SUFFIX,talenton.com
+  - DOMAIN-SUFFIX,tdnsv6.com
+  - DOMAIN-SUFFIX,toutiaocloud.com
+  - DOMAIN-SUFFIX,ulpay.com
+  - DOMAIN-SUFFIX,umeng.com
+  - DOMAIN-SUFFIX,umengcloud.com
+  - DOMAIN-SUFFIX,vegslb.com
+  - DOMAIN-SUFFIX,vscode-cdn.net
+  - DOMAIN-SUFFIX,wasu.tv
+  - DOMAIN-SUFFIX,windows.com
+  - DOMAIN-SUFFIX,wxgateway.com
+  - DOMAIN-SUFFIX,xbtest.com
+  - DOMAIN-SUFFIX,xinqiucc.com
+  - DOMAIN-SUFFIX,yibotest.com
+  - DOMAIN-SUFFIX,zjsms.com
