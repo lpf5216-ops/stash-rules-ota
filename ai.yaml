@@ -28,3 +28,4 @@ payload:
   - DOMAIN-SUFFIX,google.ca
   - DOMAIN-SUFFIX,oaistatic.com
   - DOMAIN-SUFFIX,oaiusercontent.com
+  - DOMAIN-SUFFIX,withgoogle.com
